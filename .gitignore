@@ -1,0 +1,7 @@
+.env
+Freshwise/Resources/GeneratedSecrets.plist
+Config/GeneratedSecrets.xcconfig
+DerivedData/
+.xcodebuildmcp/
+**/xcuserdata/
+.DS_Store

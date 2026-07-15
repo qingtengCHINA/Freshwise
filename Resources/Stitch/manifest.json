@@ -1,0 +1,63 @@
+{
+  "project": {
+    "id": "14041270575938241866",
+    "title": "AI Food Freshness Manager"
+  },
+  "screens": [
+    {
+      "id": "8bd9203cbe3b4f1497298e32a535f103",
+      "title": "统计页 - 浪费报告",
+      "width": "780",
+      "height": "1768",
+      "deviceType": "MOBILE",
+      "screenshotFile": "8bd9203cbe3b4f1497298e32a535f103.png",
+      "htmlFile": "8bd9203cbe3b4f1497298e32a535f103.html",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/AP1WRLvkRCgIw4VSOK3Jj5kqcZJOdOmo9ZhosHXxK3QZyAXbWclF7sPfL_RlsSRgu-pL-Y9pcmeiZxkDP9paQXjjHELaXw3gqlnFNKExRleDoZQFOYQDO8nX2Iabl6yaakO5N-UgnBTuhFmTZ3dQKvlxF-6wpU7rU7BCZxq8N-HkUfz-E5M5ioqpfpGSbJKlkjByHCMHyLq7LI8gpaiNd_2Zslzoq0kAuN-LWld16ZO42arlqQSjRNEGyFwPmzTm",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzg1ZTcxMGQzOTMzZTQ3MWNiZGRiM2ViYTE3Yzc4M2JjEgsSBxDDx__x8AIYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDA0MTI3MDU3NTkzODI0MTg2Ng&filename=&opi=89354086"
+    },
+    {
+      "id": "6b67a6417f1c4d6bb3b6cda9ededab30",
+      "title": "食物详情 - 详细信息",
+      "width": "780",
+      "height": "2210",
+      "deviceType": "MOBILE",
+      "screenshotFile": "6b67a6417f1c4d6bb3b6cda9ededab30.png",
+      "htmlFile": "6b67a6417f1c4d6bb3b6cda9ededab30.html",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/AP1WRLs65nmaX9WqPalFX3sqy5X2g9QTGj5W_M5WFiZJzJquvN2epGHW2qHSvij_Vk7ZkBAhjPSBtYid9k6_u8m7f6lgM_4KXKtdbdNH-NtiFocgZTvXV8zV9VRPBZTaIGNMHxV45xo9sdy0mX5mDCoA0baO9UgltfojYHnWf5OU-udsb5wMMcYp8B-NDJPr9Rr1Fd8E2nThYgTHyvG5DVXrd3vpK1sPaAS_UqLI7m9k7C2zlWKs2MCnI5e0nBWi",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzYyZjNmYTczN2Y5ZjRlN2U4YzRkMjVlYzcwMWI1NTQwEgsSBxDDx__x8AIYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDA0MTI3MDU3NTkzODI0MTg2Ng&filename=&opi=89354086"
+    },
+    {
+      "id": "2095aefb2ef94fb28e2df69655e55ff6",
+      "title": "首页 - 您吃了吗？",
+      "width": "780",
+      "height": "1768",
+      "deviceType": "MOBILE",
+      "screenshotFile": "2095aefb2ef94fb28e2df69655e55ff6.png",
+      "htmlFile": "2095aefb2ef94fb28e2df69655e55ff6.html",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/AP1WRLsKoMrebk7RYfEuUC55WPlE4A8YkIqBaoeL9lu0gucOSN6dLQNnxPPhccvioj-Quk3-xwDU8pnO0Sb_tLffBNp-uMywSXaI7vXe-SWHgoJTlaRA3dPkFIbSnRHCeNO-BgONEg4Yg84lf54uSG7stuGZhKJZUigFkVKFLIqpYy8eUrVvOjBiRb5m2JhW07vi2FnDtR8C_COKZSrHKi-M0maNfcopdRADu5WuJcJ0nEmgmgy-Kds7WEk_LFvc",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzAwMDY1NTdhNTY4MGJiODcwMzM4NGNjNGUxMjJkZDA3EgsSBxDDx__x8AIYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDA0MTI3MDU3NTkzODI0MTg2Ng&filename=&opi=89354086"
+    },
+    {
+      "id": "5e32454735c54195bad6d2913dbfc225",
+      "title": "食物库 - 全部库存",
+      "width": "780",
+      "height": "1768",
+      "deviceType": "MOBILE",
+      "screenshotFile": "5e32454735c54195bad6d2913dbfc225.png",
+      "htmlFile": "5e32454735c54195bad6d2913dbfc225.html",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/AP1WRLtwos1IUwY-KUAmVkiA8fQHpksz0EZTO_PwNtmBUCq0BTvtsrn5xsy3O9sNaQpiqHq9vM3p5jtBMoYP3671TxqqYy27XJ8-plnjTFYpcXKASoeENe7Mxykl9rxaIfp44PwGcye3EqZuSLONeelHZQ4f6xF755bHQOYJdJI1Fp9p8ga3xxcC6WT_2rHUQ6uxL0nApnflST4EV8lOnEHaenTY40oWn7zE7ktQsaIw97qq9F9cbaodGMjHCNU",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzZlOGUxMDkwN2IyZDQ1NTdiN2Q0NDc3NTFlY2QxMWE1EgsSBxDDx__x8AIYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDA0MTI3MDU3NTkzODI0MTg2Ng&filename=&opi=89354086"
+    },
+    {
+      "id": "dc9f1dcecd32498391a2aeffcdbcfe90",
+      "title": "添加食物 - AI 识别",
+      "width": "780",
+      "height": "1788",
+      "deviceType": "MOBILE",
+      "screenshotFile": "dc9f1dcecd32498391a2aeffcdbcfe90.png",
+      "htmlFile": "dc9f1dcecd32498391a2aeffcdbcfe90.html",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/AP1WRLtXugdQm-uFBAEABJwj6Z_0RwO3JegEp8wcmoxoEpYM3ZrqVEEWjlUffPVPDUhnQBJxNscmgy3b6BBs8TYehNZ0ApTlpc6aJZNjB_bydHR5fZMB8QrAjNiMdt7_gd_cfWxUWsJLdaJyNnFfWwA6eEk01kuz4bNo-rmoOomqaGCyLn4No2AXrNns5KgjbRVbVlyeEM7kbEMRxO66vOaXVd6hfZYVlckekxX9ggU32O8uJ3kLWsE7vcHHfpaK",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzMxNTRiZWVjMDYwNTQxNDJiZTM5YmRmODU0YTlmYmZmEgsSBxDDx__x8AIYAZIBJAoKcHJvamVjdF9pZBIWQhQxNDA0MTI3MDU3NTkzODI0MTg2Ng&filename=&opi=89354086"
+    }
+  ]
+}

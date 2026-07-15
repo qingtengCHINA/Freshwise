@@ -1,0 +1,272 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>您吃了吗？ - Home</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary": "#94001d",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#95d4b3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb86b",
+                        "outline": "#707973",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-surface": "#2e3132",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#bfc9c1",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#fd9d1a",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#2d6a4f",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-container": "#a8e7c5",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#002114",
+                        "tertiary-container": "#bc162d",
+                        "background": "#f8f9fa",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary": "#895100",
+                        "on-error-container": "#93000a",
+                        "primary": "#0f5238",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-secondary-fixed": "#2c1700",
+                        "secondary-fixed": "#ffdcbc",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ffcecc",
+                        "on-secondary-container": "#663b00",
+                        "inverse-primary": "#95d4b3",
+                        "surface-tint": "#2c694e",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#404943",
+                        "on-secondary-fixed-variant": "#683d00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "margin-horizontal": "16px",
+                        "xs": "8px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "md": "16px",
+                        "sm": "12px",
+                        "xl": "32px",
+                        "safe": "env(safe-area-inset-bottom, 20px)"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter", "sans-serif"],
+                        "status-badge": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "body-sm": ["Inter", "sans-serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "41px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "status-badge": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["20px", { "lineHeight": "25px", "fontWeight": "600" }],
+                        "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["15px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["17px", { "lineHeight": "22px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-margin-horizontal h-14 w-full">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container flex-shrink-0 border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A softly lit, high-key portrait of a person exuding calm and organization, set against a pristine, minimalist white background with subtle hints of natural green foliage, perfectly reflecting the mindful consumption app's clean, modern light-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkQk_R0ymeyIDrDHlSRufvab2oET3H8T1HGpvXMKL_-xxcRtfjgY8NeXbRqlaI19K8OWTNVSDa5CkXQGlspisrD2wI1opJTDl-BY6gtMIamvhpJ7KmhQ5WkYQG6g2f9D8vjwm1qfg-8-OYBZR6wWvA4kh3_g4eWh57zh2fFabVTrPV6WXApxbMpu2fB-y5Ue-AWIdTPMCdrqH50oPECD0kcFIgacfMKEk9sxRDeueGIywKaUvcl-Dl7iX9nRdPg_3OlRmrVZ5F0G0b">
+</div>
+
+<button class="text-primary dark:text-inverse-primary hover:opacity-80 transition-opacity active:scale-95 duration-150 flex items-center justify-center w-8 h-8 flex-shrink-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 pt-20 pb-28 px-margin-horizontal flex flex-col gap-lg">
+<!-- Quick Stats (Bento Grid Style) -->
+<section class="flex flex-col gap-sm">
+<div class="grid grid-cols-2 gap-sm">
+<!-- Total Stock Card -->
+<div class="bg-primary text-on-primary rounded-xl p-sm flex flex-col justify-between aspect-square shadow-sm">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-[28px] opacity-90" style="font-variation-settings: 'FILL' 1;">kitchen</span>
+<span class="font-label-caps text-label-caps opacity-80">Overview</span>
+</div>
+<div class="mt-auto">
+<div class="font-display text-display">42</div>
+<div class="font-body-sm text-body-sm opacity-90">Total Stock</div>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<!-- Expiring Soon Mini Card -->
+<div class="bg-secondary-container text-on-secondary-container rounded-xl p-sm flex-1 flex flex-col justify-center relative overflow-hidden shadow-sm">
+<div class="relative z-10 flex items-center justify-between">
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile">5</div>
+<div class="font-label-caps text-label-caps opacity-90 mt-1">Expiring Soon</div>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -bottom-2 -right-2 text-5xl opacity-10" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<!-- Expired Mini Card -->
+<div class="bg-error-container text-on-error-container rounded-xl p-sm flex-1 flex flex-col justify-center relative overflow-hidden shadow-sm">
+<div class="relative z-10 flex items-center justify-between">
+<div>
+<div class="font-headline-lg-mobile text-headline-lg-mobile">2</div>
+<div class="font-label-caps text-label-caps opacity-90 mt-1">Expired</div>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -bottom-2 -right-2 text-5xl opacity-10" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Today's Priority -->
+<section class="flex flex-col gap-sm">
+<div class="flex justify-between items-end mb-1">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Today's Priority</h2>
+<button class="font-body-sm text-body-sm text-outline hover:text-primary transition-colors">See All</button>
+</div>
+<div class="flex flex-col gap-sm">
+<!-- Expired Item -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-sm flex items-center gap-sm relative overflow-hidden shadow-sm">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-error"></div>
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-outline">
+<span class="material-symbols-outlined text-[24px]">egg</span>
+</div>
+<div class="flex-1 flex flex-col min-w-0">
+<div class="font-body-md text-body-md font-bold truncate text-on-surface">Organic Eggs</div>
+<div class="flex items-center gap-xs mt-1">
+<span class="px-2 py-[2px] rounded bg-error-container text-on-error-container font-status-badge text-status-badge inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                                Expired 1d ago
+                            </span>
+</div>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-outline hover:bg-error-container hover:text-error transition-colors flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<!-- Expiring Today Item -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-sm flex flex-col gap-sm relative overflow-hidden shadow-sm">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary-container"></div>
+<div class="flex items-center gap-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center flex-shrink-0 text-outline">
+<span class="material-symbols-outlined text-[24px]">water_drop</span>
+</div>
+<div class="flex-1 flex flex-col min-w-0">
+<div class="font-body-md text-body-md font-bold truncate text-on-surface">Almond Milk</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Dairy Alternative</div>
+</div>
+<span class="px-2 py-[2px] rounded bg-secondary-container text-on-secondary-container font-status-badge text-status-badge flex-shrink-0 inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                            Action Needed
+                        </span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden mt-1">
+<div class="h-full bg-secondary-container w-[95%] rounded-full"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Additions (Horizontal Scroll) -->
+<section class="flex flex-col gap-sm">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Recent Additions</h2>
+<div class="flex overflow-x-auto gap-sm pb-2 snap-x no-scrollbar -mx-margin-horizontal px-margin-horizontal">
+<div class="w-32 flex-shrink-0 flex flex-col gap-xs snap-start">
+<div class="w-32 h-32 rounded-xl bg-surface-container overflow-hidden border border-outline-variant relative">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist flat-lay photograph of vibrant green bell peppers resting on a pristine, slightly textured white marble surface. The lighting is soft and natural, emphasizing freshness and complementing a modern, eco-conscious food inventory application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm5j09ckFVCfz-pDW9RNBmNB9VM08YiZE13VvfSKgZG2syuWeyW3hMUolk9qcqFT_7R4z-_WEsPfaNR6klHnS0XBefULq0GKBlzPNfYK78OTUbTHe-eKUu4bChlPYCiEuNT5cKnjB9awlhfuYdf8-vYrj3ta2Fc8KNdQ4DyS1EMFAwWtP0pdaEqMtcCrQldsFhBfFncxONDkPTQj2itvXd00SW9PNvNsVbr2e1KvN-smlqw480uly0rGLbC1ZKi-pBZilFpMzIHhbS">
+<div class="absolute top-2 right-2 bg-surface/80 backdrop-blur-md rounded-full px-1.5 py-0.5 font-label-caps text-label-caps text-primary shadow-sm">New</div>
+</div>
+<div class="mt-1">
+<div class="font-body-md text-body-md font-bold truncate text-on-surface">Bell Peppers</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Vegetables</div>
+</div>
+</div>
+<div class="w-32 flex-shrink-0 flex flex-col gap-xs snap-start">
+<div class="w-32 h-32 rounded-xl bg-surface-container overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="An inviting, warmly lit shot of an artisan sourdough bread loaf sitting on a clean, light wooden cutting board. The background is a soft, out-of-focus white, perfectly aligning with a premium, minimalist app aesthetic focused on organized pantry management." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGvI4QvBPIJlnLOJuvqc3M7xpI-PWQstVhuTXbMteO4oO0vrjm94tqzsdTQlswm1nCDf_BBhLLEVHkYwvKSx-o2seV1Fgr0rQ3MuFgnPfa-eOPN78iszJ9DnI3ekZo-C-SKv_GGDIqHNpC_EP0DzPZ11FTqodS5qFJzugc4NhEaHsyvgBFxHOLCn5kdZ_hFh9Wn5RcitpOIVCLsbhPAntIEopRMRtPgIAuknem14lA-1nKlJP6HdcJtfdhqJj4HlnB3jItuKR6cmL9">
+</div>
+<div class="mt-1">
+<div class="font-body-md text-body-md font-bold truncate text-on-surface">Sourdough</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Bakery</div>
+</div>
+</div>
+<div class="w-32 flex-shrink-0 flex flex-col gap-xs snap-start">
+<div class="w-32 h-32 rounded-xl bg-surface-container overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A high-key, stylized photograph of two perfectly ripe avocados, halved to show the green interior, resting on a stark white background. The image feels fresh, clean, and highly organized, suited for a modern food tracking interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU3mB2PFF6MTWOr8DWSWiq4pLi3pADskhrJeYrTX3AbDJxOKfAcFs6lnUaZMW0pmHj_1ZSx6Tc5Mu3e9UL5qkQhSb9KhT7VnDVlm1CfMO0eN4RoERAtEmr7wsdp1VhWM8HDLKaHBk2CzV6dwsVAGuku6PkHKnnQGS7Hn_CUupECMLm-_Ytve9qsnmk-fyqdEDR6F606KldYCly-1FiBWIhwAJKA59C77--3e6Dwul4cjAzAX8dvLWPc3ER8ID6CfhkI5G5b-NGTL5p">
+</div>
+<div class="mt-1">
+<div class="font-body-md text-body-md font-bold truncate text-on-surface">Avocados</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant truncate">Produce</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="fixed bottom-0 w-full z-50 pb-safe border-t border-outline-variant dark:border-outline bg-surface/90 backdrop-blur-xl">
+<div class="flex justify-around items-center h-16 w-full px-2">
+<!-- Active: 首页 -->
+<button class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold scale-90 transition-transform duration-200 w-16">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-label-caps">首页</span>
+</button>
+<!-- Inactive: 库存 -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-16 rounded-lg py-1">
+<span class="material-symbols-outlined mb-1">reorder</span>
+<span class="font-label-caps text-label-caps">库存</span>
+</button>
+<!-- Inactive: 统计 -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-16 rounded-lg py-1">
+<span class="material-symbols-outlined mb-1">insert_chart</span>
+<span class="font-label-caps text-label-caps">统计</span>
+</button>
+<!-- Inactive: 我的 -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-16 rounded-lg py-1">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-caps text-label-caps">我的</span>
+</button>
+</div>
+</nav>
+
+
+</body></html>

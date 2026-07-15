@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知穿孔新鲜标志</title>
+  <desc id="desc">一个带有叶片形负空间的圆形标志，代表从库存中识别和筛选新鲜度。</desc>
+  <path fill="currentColor" fill-rule="evenodd" d="M50 14a36 36 0 1 0 0 72 36 36 0 0 0 0-72Zm0 9a27 27 0 1 1 0 54 27 27 0 0 1 0-54Zm-3 17c-4 0-7 3-7 7s3 7 7 7c5 0 9-3 12-7-3-4-7-7-12-7Zm14-6c5-5 10-5 14-3-1 6-5 10-11 11-3 0-6-1-8-3 1-2 3-4 5-5Z"/>
+</svg>

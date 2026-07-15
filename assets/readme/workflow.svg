@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知食品识别与提醒流程</title>
+  <desc id="desc">四步流程：拍摄或选择照片，调用自定义视觉模型或 Kimi 回退，解析 JSON 并计算日期，最后保存到 SwiftData 并安排本地通知。</desc>
+  <rect width="1200" height="270" rx="24" fill="#F8F9FA" stroke="#BFC9C1"/>
+  <text x="48" y="38" fill="#0F5238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">THE FRESHNESS LOOP / 实际实现路径</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+    <g transform="translate(48 72)">
+      <rect width="238" height="112" rx="16" fill="#FFFFFF" stroke="#D2DBD5"/>
+      <circle cx="32" cy="34" r="18" fill="#B1F0CE"/>
+      <text x="32" y="40" text-anchor="middle" fill="#0F5238" font-size="17" font-weight="700">1</text>
+      <text x="64" y="24" fill="#191C1D" font-size="19" font-weight="700">拍摄 / 选择</text>
+      <text x="64" y="54" fill="#404943" font-size="14">PhotosUI 或系统相机</text>
+      <text x="64" y="78" fill="#707973" font-size="13">图片归一化后进入识别</text>
+    </g>
+    <path d="M306 128H342" stroke="#0F5238" stroke-width="2" stroke-linecap="round"/>
+    <path d="m334 120 10 8-10 8" fill="none" stroke="#0F5238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(358 72)">
+      <rect width="238" height="112" rx="16" fill="#FFFFFF" stroke="#D2DBD5"/>
+      <circle cx="32" cy="34" r="18" fill="#B1F0CE"/>
+      <text x="32" y="40" text-anchor="middle" fill="#0F5238" font-size="17" font-weight="700">2</text>
+      <text x="64" y="24" fill="#191C1D" font-size="19" font-weight="700">视觉识别</text>
+      <text x="64" y="54" fill="#404943" font-size="14">用户模型优先</text>
+      <text x="64" y="78" fill="#707973" font-size="13">失败时回退内置 Kimi</text>
+    </g>
+    <path d="M616 128H652" stroke="#0F5238" stroke-width="2" stroke-linecap="round"/>
+    <path d="m644 120 10 8-10 8" fill="none" stroke="#0F5238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(668 72)">
+      <rect width="238" height="112" rx="16" fill="#FFFFFF" stroke="#D2DBD5"/>
+      <circle cx="32" cy="34" r="18" fill="#FFDDBC"/>
+      <text x="32" y="40" text-anchor="middle" fill="#895100" font-size="17" font-weight="700">3</text>
+      <text x="64" y="24" fill="#191C1D" font-size="19" font-weight="700">JSON → 日期</text>
+      <text x="64" y="54" fill="#404943" font-size="14">字段回填与分类约束</text>
+      <text x="64" y="78" fill="#707973" font-size="13">保质期天数换算到期日</text>
+    </g>
+    <path d="M926 128H962" stroke="#0F5238" stroke-width="2" stroke-linecap="round"/>
+    <path d="m954 120 10 8-10 8" fill="none" stroke="#0F5238" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g transform="translate(978 72)">
+      <rect width="174" height="112" rx="16" fill="#FFFFFF" stroke="#D2DBD5"/>
+      <circle cx="32" cy="34" r="18" fill="#B1F0CE"/>
+      <text x="32" y="40" text-anchor="middle" fill="#0F5238" font-size="17" font-weight="700">4</text>
+      <text x="64" y="24" fill="#191C1D" font-size="19" font-weight="700">本地闭环</text>
+      <text x="64" y="54" fill="#404943" font-size="14">SwiftData 保存</text>
+      <text x="64" y="78" fill="#707973" font-size="13">UserNotifications 提醒</text>
+    </g>
+  </g>
+  <text x="48" y="230" fill="#707973" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">No backend required  ·  API keys stay out of source control  ·  Local data first</text>
+</svg>

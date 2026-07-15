@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Food Detail</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary": "#94001d",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#95d4b3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb86b",
+                        "outline": "#707973",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-surface": "#2e3132",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#bfc9c1",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#fd9d1a",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#2d6a4f",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-container": "#a8e7c5",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#002114",
+                        "tertiary-container": "#bc162d",
+                        "background": "#f8f9fa",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary": "#895100",
+                        "on-error-container": "#93000a",
+                        "primary": "#0f5238",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-secondary-fixed": "#2c1700",
+                        "secondary-fixed": "#ffdcbc",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ffcecc",
+                        "on-secondary-container": "#663b00",
+                        "inverse-primary": "#95d4b3",
+                        "surface-tint": "#2c694e",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#404943",
+                        "on-secondary-fixed-variant": "#683d00"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "lg": "24px",
+                        "margin-horizontal": "16px",
+                        "xs": "8px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "md": "16px",
+                        "sm": "12px",
+                        "xl": "32px",
+                        "safe-top": "env(safe-area-inset-top)",
+                        "safe-bottom": "env(safe-area-inset-bottom)"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "status-badge": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Inter", "sans-serif"],
+                        "headline-lg": ["Inter", "sans-serif"],
+                        "body-sm": ["Inter", "sans-serif"],
+                        "label-caps": ["Inter", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"]
+                    },
+                    fontSize: {
+                        "display": ["34px", { "lineHeight": "41px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "status-badge": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["20px", { "lineHeight": "25px", "fontWeight": "600" }],
+                        "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["15px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["17px", { "lineHeight": "22px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Setup base utilities for safe area padding */
+        .pt-safe { padding-top: max(env(safe-area-inset-top), 1rem); }
+        .pb-safe { padding-bottom: max(env(safe-area-inset-bottom), 1.5rem); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen">
+<!-- Immersive Header Image -->
+<div class="relative w-full h-80 bg-cover bg-center" data-alt="A stunning, high-resolution, top-down photograph of a vibrant and fresh organic kale bunch resting gracefully on a pristine, modern white marble kitchen countertop. The scene is illuminated by bright, natural daylight streaming in, creating soft, elegant shadows that highlight the crisp textures of the green leaves. The overall aesthetic is highly minimalist, clean, and organized, perfectly capturing a light-mode 'Mindful Consumption' dietary theme. Accents of warm wood from a nearby cutting board add a touch of organic warmth to the composition." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAA0JrOgnh3o67jiUFDLa6ErbZ6qcpRZ3XLgTt44dCyJ1CePnPTAl9oHYJG3_84qtetyPr8wm-zke1t8mzBDgBa41_v6aRyr7IAQSEa2W7mk86p4IaFIKs1hl23cW8x0yTFe4K7Yin2y5sYus8ojYwyB3FHTfnQsm0tZm-RBWg551ko8A6dmEMgDJhnrOd0XadFiwVm3ytwbP_6_rd6UTEzMDNhNTlr1Rt3lP4GN8733k0Wha79TEVYtC5PtQdhubm5mlNux0OPYe7')">
+<!-- Gradient Overlay for readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+<!-- Custom Detail View Header (Overrides JSON Shell due to Task-Focused Navigation) -->
+<div class="absolute top-0 left-0 right-0 p-4 pt-safe flex justify-between items-center z-20">
+<button class="w-10 h-10 rounded-full bg-surface/30 backdrop-blur-md flex items-center justify-center text-white hover:bg-surface/40 transition-colors border border-white/20">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-surface/30 backdrop-blur-md flex items-center justify-center text-white hover:bg-surface/40 transition-colors border border-white/20">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-error/90 backdrop-blur-md flex items-center justify-center text-white hover:bg-error transition-colors border border-error-container/30">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 bg-surface rounded-t-xl -mt-6 px-margin-horizontal pt-lg pb-[100px] shadow-[0_-4px_16px_rgba(0,0,0,0.05)]">
+<!-- Core Info Section -->
+<section class="flex justify-between items-start mb-lg">
+<div class="flex-1 pr-4">
+<!-- Status Badge -->
+<div class="inline-flex items-center px-2 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-status-badge text-status-badge mb-2">
+<span class="material-symbols-outlined text-[14px] mr-1" style="font-variation-settings: 'FILL' 1;">warning</span>
+                    Expiring Soon
+                </div>
+<!-- Title & Category -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-1">Organic Lacinato Kale</h1>
+<div class="flex items-center gap-1 text-on-surface-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[16px]">eco</span>
+                    Vegetables &amp; Greens
+                </div>
+</div>
+<!-- Large Countdown Bento -->
+<div class="bg-surface-container-lowest rounded-xl p-3 border border-outline-variant/30 flex flex-col items-center justify-center min-w-[72px] shadow-sm">
+<span class="font-display text-display text-secondary-container">3</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant text-center mt-1">Days<br/>Left</span>
+</div>
+</section>
+<!-- Action Suggestion / Smart Alert -->
+<section class="bg-primary-container/10 rounded-xl p-md flex items-center gap-sm mb-lg border border-primary-container/20">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<div class="flex-1">
+<h3 class="font-body-sm text-body-sm text-on-surface font-semibold">Eat now to avoid waste</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-1">Suggest recipe: Stir-fry with Garlic</p>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest border border-outline-variant/30 flex items-center justify-center text-primary shrink-0 hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</section>
+<!-- Details Bento Grid -->
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-sm">Details</h2>
+<section class="grid grid-cols-2 gap-sm mb-lg">
+<!-- Location -->
+<div class="bg-surface-container-lowest p-sm rounded-xl border border-outline-variant/30 flex flex-col gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">kitchen</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">LOCATION</p>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">Crisper Drawer</p>
+</div>
+</div>
+<!-- Shelf Life -->
+<div class="bg-surface-container-lowest p-sm rounded-xl border border-outline-variant/30 flex flex-col gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">calendar_clock</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">SHELF LIFE</p>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">7 Days Total</p>
+</div>
+</div>
+<!-- Purchased -->
+<div class="bg-surface-container-lowest p-sm rounded-xl border border-outline-variant/30 flex flex-col gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">shopping_bag</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">PURCHASED</p>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">Oct 24, 2023</p>
+</div>
+</div>
+<!-- Opened -->
+<div class="bg-surface-container-lowest p-sm rounded-xl border border-outline-variant/30 flex flex-col gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">lock_open</span>
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant">OPENED</p>
+<p class="font-body-sm text-body-sm text-on-surface font-semibold mt-0.5">Unopened</p>
+</div>
+</div>
+</section>
+<!-- Nutrition Info List -->
+<section class="bg-surface-container-lowest p-md rounded-xl border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-sm text-on-surface-variant border-b border-surface-container-high pb-2">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="font-label-caps text-label-caps">NUTRITION INFO (PER 100g)</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Calories</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">49 kcal</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-surface-container-low">
+<span class="font-body-sm text-body-sm text-on-surface">Carbs</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">8.8 g</span>
+</div>
+<div class="flex justify-between items-center py-2">
+<span class="font-body-sm text-body-sm text-on-surface">Protein</span>
+<span class="font-body-md text-body-md text-on-surface font-semibold">4.3 g</span>
+</div>
+</section>
+</main>
+<!-- Fixed Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-surface/90 backdrop-blur-xl border-t border-outline-variant/20 px-margin-horizontal pt-sm pb-safe z-50">
+<div class="flex gap-sm">
+<button class="flex-1 bg-surface-container-lowest border-2 border-error text-error font-body-md text-body-md font-semibold py-3 rounded-xl flex items-center justify-center gap-2 hover:bg-error/5 transition-colors">
+<span class="material-symbols-outlined">delete_sweep</span>
+                Mark as Wasted
+            </button>
+<button class="flex-1 bg-primary text-on-primary font-body-md text-body-md font-semibold py-3 rounded-xl flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                Mark as Eaten
+            </button>
+</div>
+</div>
+</body></html>

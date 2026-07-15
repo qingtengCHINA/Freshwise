@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>食物库</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary": "#94001d",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#95d4b3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb86b",
+                        "outline": "#707973",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-surface": "#2e3132",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#bfc9c1",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#fd9d1a",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#2d6a4f",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-container": "#a8e7c5",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#002114",
+                        "tertiary-container": "#bc162d",
+                        "background": "#f8f9fa",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary": "#895100",
+                        "on-error-container": "#93000a",
+                        "primary": "#0f5238",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-secondary-fixed": "#2c1700",
+                        "secondary-fixed": "#ffdcbc",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ffcecc",
+                        "on-secondary-container": "#663b00",
+                        "inverse-primary": "#95d4b3",
+                        "surface-tint": "#2c694e",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#404943",
+                        "on-secondary-fixed-variant": "#683d00",
+                        "status-fresh-bg": "#E8F5E9",
+                        "status-fresh-text": "#2E7D32",
+                        "status-warning-bg": "#FFF3E0",
+                        "status-warning-text": "#EF6C00",
+                        "status-expired-bg": "#FFEBEE",
+                        "status-expired-text": "#C62828"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "card": "16px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "margin-horizontal": "16px",
+                        "xs": "8px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "md": "16px",
+                        "sm": "12px",
+                        "xl": "32px",
+                        "safe": "env(safe-area-inset-bottom, 20px)"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter"],
+                        "status-badge": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "41px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "status-badge": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["20px", { "lineHeight": "25px", "fontWeight": "600" }],
+                        "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["15px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["17px", { "lineHeight": "22px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-header {
+            background-color: rgba(248, 249, 250, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden min-h-screen pb-[calc(64px+env(safe-area-inset-bottom,20px))]">
+<!-- TopAppBar equivalent for Food Library context (Search & Filters) -->
+<header class="fixed top-0 w-full z-50 glass-header px-margin-horizontal pt-safe pb-xs border-b border-surface-container-highest transition-transform duration-300" id="mainHeader">
+<div class="flex items-center justify-between h-14 mt-2">
+<h1 class="font-display text-display text-primary font-bold">库存</h1>
+<div class="flex items-center gap-xs">
+<button class="p-xs text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">tune</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="mt-xs mb-sm">
+<div class="relative flex items-center w-full h-12 bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden focus-within:ring-2 focus-within:ring-primary-container focus-within:border-primary-container transition-all">
+<span class="material-symbols-outlined text-on-surface-variant ml-sm mr-xs">search</span>
+<input class="w-full h-full bg-transparent border-none focus:ring-0 text-on-surface font-body-md placeholder-on-surface-variant/70" placeholder="搜索食物名称..." type="text"/>
+<button class="mr-xs p-xs text-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">barcode_scanner</span>
+</button>
+</div>
+</div>
+<!-- Horizontal Chips -->
+<div class="flex items-center gap-xs overflow-x-auto no-scrollbar pb-xs -mx-margin-horizontal px-margin-horizontal">
+<button class="whitespace-nowrap px-md py-[6px] rounded-full bg-primary text-on-primary font-label-caps border border-primary transition-colors">全部</button>
+<button class="whitespace-nowrap px-md py-[6px] rounded-full bg-surface-container-lowest text-on-surface-variant font-label-caps border border-outline-variant hover:bg-surface-container-low transition-colors">冷藏室</button>
+<button class="whitespace-nowrap px-md py-[6px] rounded-full bg-surface-container-lowest text-on-surface-variant font-label-caps border border-outline-variant hover:bg-surface-container-low transition-colors">冷冻室</button>
+<button class="whitespace-nowrap px-md py-[6px] rounded-full bg-surface-container-lowest text-on-surface-variant font-label-caps border border-outline-variant hover:bg-surface-container-low transition-colors">常温储藏</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-margin-horizontal pt-[180px] pb-lg">
+<!-- Section Header -->
+<div class="flex items-center justify-between mb-sm sticky top-[170px] z-40 py-xs glass-header -mx-margin-horizontal px-margin-horizontal">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">即将过期</h2>
+<button class="text-primary font-label-caps flex items-center">查看全部 <span class="material-symbols-outlined text-[16px] ml-[2px]">chevron_right</span></button>
+</div>
+<!-- Grid Layout for Items -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Card 1: Warning (Expiring Soon) -->
+<article class="bg-surface-container-lowest rounded-card p-sm border border-outline-variant flex gap-sm items-center relative overflow-hidden transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex-shrink-0 relative overflow-hidden flex items-center justify-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A modern, high-key minimalist photograph of fresh strawberries on a clean white surface. Soft natural lighting highlights the vibrant red texture. Corporate clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHOOhhU0R1WZqG1RCdDjxV6MnY6p0Ur_3XvxflPbnjfBAY87hNptzr9cKIh9p4-stmzM36qT-qTq3NRrlIgq8hdMlVzM1r5MElroPDA6oZu79ecZTts3otgGib0f4mR8FxonRO1ZKgWrtHHRgCVeicp5L-GcTpaPaOrcfndQdIUBc6ccobDYQZ6uXtc3FeM2pnlAQoQEKHfWXFz8SZVW-seKMGESnj7oKspK3Yt8BbAOQg7UQBpN4J724WLRNzwrmtADDU6EPOzLFR"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-[2px]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface truncate text-base font-semibold">新鲜草莓</h3>
+<span class="bg-status-warning-bg text-status-warning-text px-xs py-[2px] rounded-full font-status-badge text-[11px] whitespace-nowrap">剩 2 天</span>
+</div>
+<div class="flex items-center gap-base text-on-surface-variant mb-xs">
+<span class="material-symbols-outlined text-[14px]">kitchen</span>
+<span class="font-body-sm text-[13px]">冷藏室 · 蔬果层</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[4px] bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-status-warning-text rounded-full w-[10%]"></div>
+</div>
+</div>
+</article>
+<!-- Card 2: Fresh -->
+<article class="bg-surface-container-lowest rounded-card p-sm border border-outline-variant flex gap-sm items-center relative overflow-hidden transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex-shrink-0 relative overflow-hidden flex items-center justify-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A minimalist overhead shot of organic carrots with green tops on a light grey seamless background. Crisp studio lighting, clean contemporary visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCegbE982IXAaM15O12g3MXe5_cV-7isptBlSiLPOiyxH2BI2w9Ez1LWgkRmv8iKa1rbMW2DTM-1IMTXCFDhdm5DXdk9_NyOQr4OzoP4qFCKAU_w4B41nBU9DD560E-av_aIq5BW2Bf_r8lLUvjkD1Y7Pmo2pq-1OLNFWcYJM-ASnKOpuHsXuLD772uhYyGf5J1Vz8QHSl04J0Qrwr_m3tp53NYCrt1EZK2HQNGMybewK3s1uK4IKTQ3OwkoLyOoNcDYXi5Yr9NZGPo"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-[2px]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface truncate text-base font-semibold">有机胡萝卜</h3>
+<span class="bg-status-fresh-bg text-status-fresh-text px-xs py-[2px] rounded-full font-status-badge text-[11px] whitespace-nowrap">剩 14 天</span>
+</div>
+<div class="flex items-center gap-base text-on-surface-variant mb-xs">
+<span class="material-symbols-outlined text-[14px]">kitchen</span>
+<span class="font-body-sm text-[13px]">冷藏室</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[4px] bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-status-fresh-text rounded-full w-[70%]"></div>
+</div>
+</div>
+</article>
+<!-- Card 3: Expired -->
+<article class="bg-surface-container-lowest rounded-card p-sm border border-error/30 flex gap-sm items-center relative overflow-hidden transition-transform active:scale-[0.98] opacity-70">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex-shrink-0 relative overflow-hidden flex items-center justify-center">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80" data-alt="A clean, minimalist photo of a milk carton against a pure white background. Soft shadows, well-organized corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVt7YesoGHG4WG1CNmvy-ERxI0dBJi1PFvX9stM0cUBvUzQja8OS1hJG5fARNkerfYncws6sO_hNeQQtNv2sLg0dHUaz0epvfX6ottk1pVbvd8WB-8iINq0PAWCc9G5hOHzMwZRmMxmejTI6SRakKLBaKK5p-i6M1WgPY3vt-5k9cVN6fiUS44nHeJ4xA9CoJwsVjuCHWY3VOOGekQI9iBCjP0VEvPNfIooPExFOqVwZIg6vHGNvQOmw-i5IbcfyNt1tpVMaRdm9Or"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-[2px]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface truncate text-base font-semibold line-through">全脂牛奶</h3>
+<span class="bg-status-expired-bg text-status-expired-text px-xs py-[2px] rounded-full font-status-badge text-[11px] whitespace-nowrap">已过期 1 天</span>
+</div>
+<div class="flex items-center gap-base text-on-surface-variant mb-xs">
+<span class="material-symbols-outlined text-[14px]">kitchen</span>
+<span class="font-body-sm text-[13px]">冷藏室 · 门侧</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[4px] bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-status-expired-text rounded-full w-[0%]"></div>
+</div>
+</div>
+</article>
+<!-- Card 4: Fresh Pantry -->
+<article class="bg-surface-container-lowest rounded-card p-sm border border-outline-variant flex gap-sm items-center relative overflow-hidden transition-transform active:scale-[0.98]">
+<div class="w-16 h-16 rounded-lg bg-surface-container flex-shrink-0 relative overflow-hidden flex items-center justify-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A minimalist photo of artisanal pasta in a clear glass jar on a light wooden shelf. Clean, bright, airy corporate pantry aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7yFipPAPop-MG3IYXL1fTgPqeXaz5o6HPl1HH_68v4yD71FeTHtSPZ7jez-bnoUYclvgQ8ZeyWDFytVvU0uHVs6SNZYBVV7Pvex5Lq2m68OKiXJY_Vl-YnONqAWj6zvEAGYDOCvvDKXLoVOeYz_xMNeJhdyaAu7ER1prUp56HkMGHwar1qzWhAgebfc0TCppAG4FBbOyYIf6avvP8z0y6TpnTxOruWbW_oSIEzCoa-7lRbpt09vugsYafKoga9vTbgyovENjL6VRK"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start mb-[2px]">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface truncate text-base font-semibold">意大利面</h3>
+<span class="bg-surface-container-highest text-on-surface-variant px-xs py-[2px] rounded-full font-status-badge text-[11px] whitespace-nowrap">剩 320 天</span>
+</div>
+<div class="flex items-center gap-base text-on-surface-variant mb-xs">
+<span class="material-symbols-outlined text-[14px]">inventory_2</span>
+<span class="font-body-sm text-[13px]">常温储藏 · 顶层</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full h-[4px] bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-outline-variant rounded-full w-[90%]"></div>
+</div>
+</div>
+</article>
+</div>
+<!-- FAB for quick add -->
+<button class="fixed bottom-[88px] right-margin-horizontal w-14 h-14 bg-primary text-on-primary rounded-2xl shadow-[0_4px_12px_rgba(0,0,0,0.15)] flex items-center justify-center active:scale-90 transition-transform duration-200 z-40">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</main>
+<!-- BottomNavBar -->
+<!-- Content: label_texts: ["首页", "库存", "统计", "我的"], icons: ["home", "reorder", "insert_chart", "person"] -->
+<!-- Active Tab: "库存" (Inventory/Library) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 pb-safe border-t border-outline-variant dark:border-outline flex justify-around items-center h-16 bg-surface/90 backdrop-blur-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-full h-full">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-label-caps mt-1">首页</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-full h-full active:scale-90 duration-200">
+<div class="px-3 py-1 bg-primary-container/20 rounded-full mb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">reorder</span>
+</div>
+<span class="font-label-caps text-label-caps">库存</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-full h-full">
+<span class="material-symbols-outlined">insert_chart</span>
+<span class="font-label-caps text-label-caps mt-1">统计</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high transition-colors w-full h-full">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps mt-1">我的</span>
+</button>
+</nav>
+<script>
+        // Simple scroll behavior for header
+        let lastScrollTop = 0;
+        const header = document.getElementById('mainHeader');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                // Scroll down
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                // Scroll up
+                header.style.transform = 'translateY(0)';
+            }
+            lastScrollTop = scrollTop;
+        });
+    </script>
+</body></html>

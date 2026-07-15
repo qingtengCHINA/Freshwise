@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知连接厨房标志</title>
+  <desc id="desc">三个节点连接中央食品形状，代表家庭库存、识别模型和提醒之间的协作。</desc>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <path d="M32 31 46 45M68 31 54 45M34 73l13-17M66 73 53 56"/>
+    <rect x="39" y="42" width="22" height="18" rx="7"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="28" cy="27" r="6"/>
+    <circle cx="72" cy="27" r="6"/>
+    <circle cx="30" cy="77" r="6"/>
+    <circle cx="70" cy="77" r="6"/>
+  </g>
+</svg>

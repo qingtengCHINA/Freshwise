@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知冷藏叶片标志</title>
+  <desc id="desc">圆角储存容器中升起一片叶子，代表正确存放和保鲜。</desc>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <rect x="27" y="25" width="46" height="50" rx="11"/>
+    <path d="M36 64h28"/>
+    <path d="M50 61V43"/>
+  </g>
+  <path fill="currentColor" d="M50 42c7-9 15-9 20-6-1 9-7 15-16 15-5 0-9-2-12-5 2-2 5-3 8-4Z"/>
+</svg>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>添加食物 - Mindful Consumption</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#410007",
+                      "surface-container-highest": "#e1e3e4",
+                      "surface-variant": "#e1e3e4",
+                      "inverse-on-surface": "#f0f1f2",
+                      "tertiary": "#94001d",
+                      "surface-dim": "#d9dadb",
+                      "primary-fixed-dim": "#95d4b3",
+                      "on-secondary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#ffb86b",
+                      "outline": "#707973",
+                      "tertiary-fixed-dim": "#ffb3b1",
+                      "inverse-surface": "#2e3132",
+                      "on-background": "#191c1d",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#bfc9c1",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#ffdad8",
+                      "surface": "#f8f9fa",
+                      "surface-container-high": "#e7e8e9",
+                      "secondary-container": "#fd9d1a",
+                      "on-tertiary-fixed-variant": "#92001c",
+                      "surface-bright": "#f8f9fa",
+                      "primary-container": "#2d6a4f",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f3f4f5",
+                      "on-primary-container": "#a8e7c5",
+                      "surface-container": "#edeeef",
+                      "on-primary-fixed": "#002114",
+                      "tertiary-container": "#bc162d",
+                      "background": "#f8f9fa",
+                      "primary-fixed": "#b1f0ce",
+                      "secondary": "#895100",
+                      "on-error-container": "#93000a",
+                      "primary": "#0f5238",
+                      "on-primary-fixed-variant": "#0e5138",
+                      "on-secondary-fixed": "#2c1700",
+                      "secondary-fixed": "#ffdcbc",
+                      "on-surface": "#191c1d",
+                      "on-tertiary-container": "#ffcecc",
+                      "on-secondary-container": "#663b00",
+                      "inverse-primary": "#95d4b3",
+                      "surface-tint": "#2c694e",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#404943",
+                      "on-secondary-fixed-variant": "#683d00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "margin-horizontal": "16px",
+                      "xs": "8px",
+                      "base": "4px",
+                      "gutter": "12px",
+                      "md": "16px",
+                      "sm": "12px",
+                      "xl": "32px"
+              },
+              "fontFamily": {
+                      "display": ["Inter"],
+                      "status-badge": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-sm": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "display": ["34px", {"lineHeight": "41px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "status-badge": ["13px", {"lineHeight": "18px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["20px", {"lineHeight": "25px", "fontWeight": "600"}],
+                      "headline-lg": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "body-sm": ["15px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["17px", {"lineHeight": "22px", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        input[type="date"]::-webkit-calendar-picker-indicator { opacity: 0.5; cursor: pointer; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- Task Header (Suppresses Global Nav due to Transactional Intent) -->
+<header class="flex justify-between items-center px-margin-horizontal h-14 bg-surface/80 backdrop-blur-md sticky top-0 z-50">
+<button class="text-on-surface-variant font-body-md text-body-md flex items-center justify-center">取消</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold tracking-tight">添加食物</h1>
+<button class="text-primary font-body-md text-body-md font-bold flex items-center justify-center">保存</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-safe">
+<!-- Camera/Scan AI Area (Bento Top) -->
+<div class="px-margin-horizontal mt-xs">
+<div class="relative w-full h-[220px] bg-surface-container-highest rounded-xl overflow-hidden flex flex-col items-center justify-center shadow-sm">
+<!-- Camera Preview Placeholder -->
+<div class="absolute inset-0 bg-cover bg-center opacity-60" data-alt="A clean, modern top-down view of fresh groceries like crisp green apples and bright orange carrots lying on a light minimal kitchen counter. Bright natural lighting creates a fresh, light-mode aesthetic. The image feels like an iOS camera viewfinder capturing a still life, with soft ambient shadows and vibrant, appetizing colors." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAjqfo3DKQv7S7gfB_tcVBqw7IMB0LjxXOwmWkQkltam5JMu1ZAfx7cwHwBEru_rq78WGV8qF8XIaeYeBT1pcn8-5Sb-Lb9xXGv-07aTaIo7nnrR4PFZMM99cMq1hl3xQplW-K-u1IRcaoeB-TSx8HqF_ai8V7KK-eAIEWijHMQ7AgtfutXqpuXcMlASuHzz98R_0vaUWQUA4IjfvNfTI6Du6bXrk0tMvjJV7NQC96vXR2Q86x80E0zw59fADXoUEBDT2ahZftgDLOt')"></div>
+<!-- Viewfinder Overlay Elements -->
+<div class="absolute inset-0 m-6 border-2 border-primary/40 rounded-lg pointer-events-none"></div>
+<div class="absolute top-6 left-6 w-8 h-8 border-t-4 border-l-4 border-primary rounded-tl-lg pointer-events-none"></div>
+<div class="absolute top-6 right-6 w-8 h-8 border-t-4 border-r-4 border-primary rounded-tr-lg pointer-events-none"></div>
+<div class="absolute bottom-6 left-6 w-8 h-8 border-b-4 border-l-4 border-primary rounded-bl-lg pointer-events-none"></div>
+<div class="absolute bottom-6 right-6 w-8 h-8 border-b-4 border-r-4 border-primary rounded-br-lg pointer-events-none"></div>
+<!-- Scanning Indicator -->
+<div class="z-10 bg-surface-container-lowest/80 backdrop-blur-md rounded-full p-3 mb-2 shadow-sm animate-pulse">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 0;">document_scanner</span>
+</div>
+<div class="z-10 bg-inverse-surface/80 text-inverse-on-surface font-label-caps text-label-caps px-4 py-1.5 rounded-full backdrop-blur-sm">
+                    将包装或食物对准框内
+                </div>
+</div>
+</div>
+<!-- Form Section (Glassmorphism inspired iOS fields) -->
+<div class="px-margin-horizontal mt-lg space-y-gutter">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-sm shadow-sm flex flex-col">
+<!-- Name -->
+<div class="flex items-center border-b border-outline-variant/50 pb-sm pt-xs">
+<label class="w-20 text-on-surface-variant font-body-sm text-body-sm shrink-0">名称</label>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md p-0 placeholder:text-on-surface-variant/40" placeholder="例: 新疆阿克苏苹果" type="text"/>
+<button class="ml-2 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+</div>
+<!-- Category Chips -->
+<div class="flex flex-col gap-xs py-sm border-b border-outline-variant/50">
+<label class="text-on-surface-variant font-body-sm text-body-sm">分类</label>
+<div class="flex gap-xs overflow-x-auto pb-1 hide-scrollbar">
+<button class="px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label-caps text-label-caps flex items-center gap-1.5 whitespace-nowrap shadow-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">nutrition</span>水果
+                        </button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-caps text-label-caps flex items-center gap-1.5 whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px]">egg</span>肉蛋
+                        </button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-caps text-label-caps flex items-center gap-1.5 whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px]">local_drink</span>饮品
+                        </button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-caps text-label-caps flex items-center gap-1.5 whitespace-nowrap">
+<span class="material-symbols-outlined text-[16px]">bakery_dining</span>零食
+                        </button>
+</div>
+</div>
+<!-- Expiry Date -->
+<div class="flex items-center border-b border-outline-variant/50 py-sm">
+<label class="w-20 text-on-surface-variant font-body-sm text-body-sm shrink-0">保质期</label>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md p-0" type="date" value="2023-11-15"/>
+<span class="text-primary font-label-caps text-label-caps bg-primary/10 px-2 py-1 rounded-md ml-2">还剩 5 天</span>
+</div>
+<!-- Location Segmented Control -->
+<div class="flex flex-col gap-xs py-sm border-b border-outline-variant/50">
+<label class="text-on-surface-variant font-body-sm text-body-sm">存放位置</label>
+<div class="flex bg-surface-container p-1 rounded-lg">
+<button class="flex-1 py-1.5 bg-surface-container-lowest text-on-surface shadow-sm rounded-md font-body-sm text-body-sm text-center">冷藏室</button>
+<button class="flex-1 py-1.5 text-on-surface-variant font-body-sm text-body-sm text-center">冷冻室</button>
+<button class="flex-1 py-1.5 text-on-surface-variant font-body-sm text-body-sm text-center">常温区</button>
+</div>
+</div>
+<!-- Quantity & Unit -->
+<div class="flex items-center pt-sm pb-xs">
+<label class="w-20 text-on-surface-variant font-body-sm text-body-sm shrink-0">数量</label>
+<div class="flex-1 flex items-center gap-2">
+<input class="w-20 bg-surface-container rounded-lg border-none focus:ring-1 focus:ring-primary text-center font-body-md text-body-md py-1.5 px-2 text-on-surface" type="number" value="3"/>
+<div class="relative">
+<select class="bg-surface-container rounded-lg border-none focus:ring-1 focus:ring-primary font-body-md text-body-md py-1.5 pl-3 pr-8 text-on-surface appearance-none">
+<option>个</option>
+<option>kg</option>
+<option>包</option>
+<option>升</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[20px]">arrow_drop_down</span>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Analyzed Info (Asymmetric Bento Grid) -->
+<div class="grid grid-cols-5 gap-gutter mt-md">
+<!-- Nutrients Card -->
+<div class="col-span-3 bg-surface-container-low border border-primary-fixed-dim/30 rounded-xl p-sm flex flex-col gap-1.5 relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-primary-fixed/20 rounded-full blur-xl pointer-events-none"></div>
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[18px]">psychiatry</span>
+<span class="font-label-caps text-label-caps font-bold">AI 营养分析</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface leading-tight mt-1">富含维生素C与膳食纤维，低糖。推荐作为健康加餐。</p>
+</div>
+<!-- Extracted Text Card -->
+<div class="col-span-2 bg-surface-container border border-outline-variant/40 rounded-xl p-sm flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">format_ink_highlighter</span>
+<span class="font-label-caps text-label-caps">标签提取</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface mt-1 truncate">阿克苏冰糖心...</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-70 truncate">产地: 新疆</p>
+</div>
+</div>
+<!-- Bottom Actions (Non-fixed, flow with content) -->
+<div class="flex gap-gutter pt-md pb-xl">
+<button class="flex-1 py-3.5 rounded-xl border-2 border-primary-container text-primary-container font-body-md text-body-md font-bold flex justify-center items-center gap-2 hover:bg-primary-container/5 transition-colors">
+<span class="material-symbols-outlined text-[20px]">keyboard</span> 手动输入
+                </button>
+<button class="flex-1 py-3.5 rounded-xl bg-primary text-on-primary font-body-md text-body-md font-bold flex justify-center items-center gap-2 shadow-sm hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">bolt</span> 快捷模板
+                </button>
+</div>
+</div>
+</main>
+</body></html>

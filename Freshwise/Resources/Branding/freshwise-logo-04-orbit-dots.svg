@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知轨道点阵标志</title>
+  <desc id="desc">不对称的点阵围绕中央留白，代表食品状态和提醒围绕核心库存运转。</desc>
+  <g fill="currentColor">
+    <circle cx="50" cy="50" r="7"/>
+    <circle cx="29" cy="50" r="4"/>
+    <circle cx="36" cy="31" r="3.5"/>
+    <circle cx="58" cy="27" r="3"/>
+    <circle cx="73" cy="38" r="4.5"/>
+    <circle cx="72" cy="63" r="3.5"/>
+    <circle cx="51" cy="75" r="4"/>
+    <circle cx="33" cy="68" r="2.8"/>
+  </g>
+</svg>

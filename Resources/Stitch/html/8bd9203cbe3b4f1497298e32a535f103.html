@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>统计页</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#410007",
+                        "surface-container-highest": "#e1e3e4",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "tertiary": "#94001d",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#95d4b3",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ffb86b",
+                        "outline": "#707973",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "inverse-surface": "#2e3132",
+                        "on-background": "#191c1d",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#bfc9c1",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#ffdad8",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-container": "#fd9d1a",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface-bright": "#f8f9fa",
+                        "primary-container": "#2d6a4f",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-container": "#a8e7c5",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed": "#002114",
+                        "tertiary-container": "#bc162d",
+                        "background": "#f8f9fa",
+                        "primary-fixed": "#b1f0ce",
+                        "secondary": "#895100",
+                        "on-error-container": "#93000a",
+                        "primary": "#0f5238",
+                        "on-primary-fixed-variant": "#0e5138",
+                        "on-secondary-fixed": "#2c1700",
+                        "secondary-fixed": "#ffdcbc",
+                        "on-surface": "#191c1d",
+                        "on-tertiary-container": "#ffcecc",
+                        "on-secondary-container": "#663b00",
+                        "inverse-primary": "#95d4b3",
+                        "surface-tint": "#2c694e",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#404943",
+                        "on-secondary-fixed-variant": "#683d00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "margin-horizontal": "16px",
+                        "xs": "8px",
+                        "base": "4px",
+                        "gutter": "12px",
+                        "md": "16px",
+                        "sm": "12px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "display": ["Inter"],
+                        "status-badge": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display": ["34px", { "lineHeight": "41px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "status-badge": ["13px", { "lineHeight": "18px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["20px", { "lineHeight": "25px", "fontWeight": "600" }],
+                        "headline-lg": ["22px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-sm": ["15px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["17px", { "lineHeight": "22px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Circular Progress Gauge CSS */
+        .circular-chart {
+            display: block;
+            margin: 0 auto;
+            max-width: 80%;
+            max-height: 250px;
+        }
+        .circle-bg {
+            fill: none;
+            stroke: #e1e3e4;
+            stroke-width: 3.8;
+        }
+        .circle {
+            fill: none;
+            stroke-width: 2.8;
+            stroke-linecap: round;
+            animation: progress 1s ease-out forwards;
+        }
+        @keyframes progress {
+            0% {
+                stroke-dasharray: 0 100;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-safe">
+<!-- TopAppBar (Desktop / Hidden on Mobile) -->
+<header class="hidden md:flex fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md justify-between items-center px-margin-horizontal h-14 w-full">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A small, professional portrait photograph of an organized, calm individual used as a user avatar placeholder, minimalist style, bright lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDniRTfIDgfdb2pOmPYG9sLzr4osRIOUfNFCkLGIeR_HrnXv6nEqLrnaY0zeYvycPQ4vGC2Z_1nza2CYSENxGUgRuykc75y7su2L-yBm6f9U25I95V4RmYdYJEgCtVbLW4X3aZ4AcT-g17bAR9C7b4WqgAQMdSje9d4U9CWZt56zUQvTdFQCwf2gWQgX0T26lTI34luBiXQE5v41em4HBdWlk7Wpm909Cwr-QbF_BjQG5eMDN2VLdKJqnTYMwL5aGW_P2BtHAmLcVjn"/>
+</div>
+<h1 class="font-display text-display font-bold text-primary dark:text-inverse-primary">您吃了吗？</h1>
+</div>
+<div class="flex items-center gap-sm">
+<nav class="flex items-center gap-md font-label-caps text-label-caps text-on-surface-variant">
+<a class="hover:opacity-80 transition-opacity" href="#">首页</a>
+<a class="hover:opacity-80 transition-opacity" href="#">库存</a>
+<a class="text-primary dark:text-inverse-primary font-bold hover:opacity-80 transition-opacity" href="#">统计</a>
+<a class="hover:opacity-80 transition-opacity" href="#">我的</a>
+</nav>
+<button class="w-10 h-10 flex items-center justify-center text-on-surface hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-14 md:pt-20 pb-24 md:pb-8 px-margin-horizontal max-w-screen-md mx-auto">
+<!-- Header: Monthly Overview -->
+<div class="flex items-center justify-between mb-lg mt-md">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background">Monthly Overview</h2>
+<button class="flex items-center gap-xs px-sm py-xs bg-surface-container-low rounded-full border border-outline-variant hover:bg-surface-container-high transition-colors">
+<span class="font-body-sm text-body-sm">October 2023</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_drop_down">arrow_drop_down</span>
+</button>
+</div>
+<!-- Health Score (Bento Box Hero) -->
+<section class="bg-surface-container-lowest rounded-xl p-md mb-gutter border border-outline-variant">
+<div class="text-center mb-sm">
+<h3 class="font-body-sm text-body-sm text-on-surface-variant mb-base">Kitchen Health Score</h3>
+<p class="font-label-caps text-label-caps text-outline">Overall Management Performance</p>
+</div>
+<div class="relative flex justify-center items-center py-md">
+<svg class="circular-chart w-48 h-48" viewbox="0 0 36 36">
+<path class="circle-bg" d="M18 2.0845
+                        a 15.9155 15.9155 0 0 1 0 31.831
+                        a 15.9155 15.9155 0 0 1 0 -31.831"></path>
+</svg></div></section></main></body></html>

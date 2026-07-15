@@ -1,0 +1,790 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		025B1D93E7C822A3D10AF576 /* FoodImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA66797E6B299929542580D1 /* FoodImageView.swift */; };
+		03002969471BCFCE2248D653 /* HealthScoreRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871B796D3685E768CCF2E061 /* HealthScoreRing.swift */; };
+		06F5817E24D921F0A4A7C438 /* ImageSourceMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C92D04E6F2EC0F16CF27605 /* ImageSourceMenu.swift */; };
+		0B0B8D518B48E8A231277921 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23267B7CE92259A05F0A022A /* ImagePicker.swift */; };
+		0C9AD34F1223200B48455D90 /* freshwise-logo-02-cold-leaf.svg in Resources */ = {isa = PBXBuildFile; fileRef = 4732C42430EC3D6C64B86377 /* freshwise-logo-02-cold-leaf.svg */; };
+		0DD6DE1E3D839BA65FB0E738 /* freshwise-logo-04-orbit-dots.svg in Resources */ = {isa = PBXBuildFile; fileRef = 3D71135518FFF28A94B684E5 /* freshwise-logo-04-orbit-dots.svg */; };
+		151BD83183C95E127FF3682D /* EditFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4797F0981F7708F54FAF98F4 /* EditFoodView.swift */; };
+		1F8C4AC129F530311AE3147F /* AppPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCEF5BE012F878601BE24358 /* AppPreferences.swift */; };
+		26A615819BB562C71B1330EC /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72EEAF1C6D68AB5DCD3349DB /* StatisticsViewModel.swift */; };
+		26C2E4FA5A81CF7972EDA1B5 /* HealthAdviceCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47407756F07B5B9CE9DB06BA /* HealthAdviceCenterView.swift */; };
+		28C9C0451CEAB137FDEFBDAE /* FoodStatusCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21AC97DAEC60ABF7A6B4A8C /* FoodStatusCalculatorTests.swift */; };
+		2A00CF712CAB9DE5164E2891 /* HealthAdvice.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE8BB88B9E501F26B4DC28B7 /* HealthAdvice.swift */; };
+		2A819DFD1427E240D6268B60 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360D3C9D37120AE665024F6C /* AppTypography.swift */; };
+		2B2C657A76E863248A477391 /* LegacySampleDataCleaner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2A252CD4AA7EE8D5E8BF14 /* LegacySampleDataCleaner.swift */; };
+		338987174507F2D70CBBD7DF /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EE4FF58D927501C1CB64A5 /* HomeViewModel.swift */; };
+		34486D8C09A4F3FD6C6C7D75 /* LaunchAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9184018BD9C9B295EEEDDF43 /* LaunchAnimationView.swift */; };
+		35D22D9AC1B3C580F8D392DA /* AIProviderVisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1FCFFF2FC40438BB368931C /* AIProviderVisionService.swift */; };
+		37DF0C4FE2C9778100E16A6E /* FoodEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A1C42B95D6B7A2931695FE1 /* FoodEnums.swift */; };
+		3AB80841A282E55EAF4D123E /* FoodCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99808FBE58F6D42A986438D3 /* FoodCard.swift */; };
+		3DD346F1E54AB204C999CFAC /* KimiVisionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F38BD84F7D4662B9BA86C8AD /* KimiVisionServiceTests.swift */; };
+		3DDF068439DD696A440FD3E3 /* ShelfLifeAdvisorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D2F41E6534B2DD9B657C7B0 /* ShelfLifeAdvisorTests.swift */; };
+		3FE4429AE34ABEDD90E4D27F /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CBE7B05F2DA824D7F7C37BF /* StatisticsView.swift */; };
+		3FF29CFB9FDBBBFCA3B3B8F5 /* AddFoodViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5BD7D4448250B9BB59B47FF /* AddFoodViewModelTests.swift */; };
+		42ECAB46BBE0396BF7712191 /* InventoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9908D6B1F3A1132441F26BD9 /* InventoryViewModel.swift */; };
+		47794EC33354F0F5A700DDD9 /* KimiConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF6A1AEE7846B5580959D298 /* KimiConfiguration.swift */; };
+		4856F2033B212502BB1487D9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD8A16AF52822522A821E0F /* HomeView.swift */; };
+		4B8DFD24DB76EDA051CDE5A0 /* CustomAIModelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42FD9B21BE5DA5D708E43DCD /* CustomAIModelStore.swift */; };
+		4CE0CE727969389C2ED2DF8D /* CustomModelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C54C9DFF859338EAB50C203B /* CustomModelViewModel.swift */; };
+		57AC8778C22E16FB8E64F7ED /* FreshnessProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = F54A5E5BC4D7F7F9F0BFEFC0 /* FreshnessProgressBar.swift */; };
+		5CED79D7DC6F2381DA978760 /* AppLocalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED3A32C3C476A12E0EBE975 /* AppLocalizer.swift */; };
+		703528C708559EAE1FBA8B86 /* FoodStatusCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FA88F0368C1B5D2E03F53EB /* FoodStatusCalculator.swift */; };
+		725AA701291EFD736EE2F113 /* FoodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D37E0703D659129F35C154 /* FoodDetailView.swift */; };
+		752A0D80B68E0E506DB14AC6 /* FoodDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E2A227995A590BE7CA56A1 /* FoodDetailViewModel.swift */; };
+		7846E3120754F1DD974C2C8C /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4699D331FD47F7B4796BDAC1 /* AppTheme.swift */; };
+		7FF3FD00166A34D1EF4AA629 /* MetricCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7907C3F637D587116C916321 /* MetricCard.swift */; };
+		81ADBC66FD977CA674EBC5D6 /* freshwise-logo-2048.png in Resources */ = {isa = PBXBuildFile; fileRef = 6BD93F88E719B57C5BED6745 /* freshwise-logo-2048.png */; };
+		81FCE7BD5E5651219EF7C2E6 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = B1C031C340A2252327AAA893 /* README.md */; };
+		8506F3F5DC8B6A8CF798AE3E /* AddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 774D931CF1F57501C7740615 /* AddFoodView.swift */; };
+		850E5D26E2D2F45EDBA322D1 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E628EED3938F4F2A0494EABA /* StatusBadge.swift */; };
+		854FC7295A94B21EA57EBF72 /* freshwise-logo-03-punched-freshness.svg in Resources */ = {isa = PBXBuildFile; fileRef = 94BCEA30288484E0141D2482 /* freshwise-logo-03-punched-freshness.svg */; };
+		896B4456963CC7F5B3C7A51C /* freshwise-logo-06-connected-kitchen.svg in Resources */ = {isa = PBXBuildFile; fileRef = DFE0BD369D1433CEDA2FF4FE /* freshwise-logo-06-connected-kitchen.svg */; };
+		896E9520FDB6ADECC402B8A2 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C53EE3D934A0C683F6C9A788 /* Localizable.strings */; };
+		8B17F9D6F11F62932564C0B3 /* CustomModelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BC6DFAA91C0AFC212586F1 /* CustomModelView.swift */; };
+		8CBB5D5BB530A6DDADABF882 /* ApplicationSupportDirectory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8CA59F67344CB116879B9AD /* ApplicationSupportDirectory.swift */; };
+		99810B29C26C77DF0F2423A5 /* FreshwiseMotionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFDF07A93D5C4D9B0E5ED57F /* FreshwiseMotionTests.swift */; };
+		9CB3E83643FFE9842EE4C675 /* HealthAdviceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E24D2D7B624FC1CB22D97F04 /* HealthAdviceViewModel.swift */; };
+		9EC1313E737DC47A3471FDC9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AE06AE054B1D2B0DC8C229D5 /* Assets.xcassets */; };
+		AB18833E2C9A2CBE25C34EC3 /* CustomAIModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BBF80ABF22D1626D0F20D82 /* CustomAIModelTests.swift */; };
+		AF4E7B0B6FF599C616E40444 /* ImageDataProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1135D34E4F5A0046F1A1A97 /* ImageDataProcessor.swift */; };
+		AF69C611D134BEB83C9217C2 /* freshwise-logo-05-flow-lines.svg in Resources */ = {isa = PBXBuildFile; fileRef = 174313D91329B6BCB9338F76 /* freshwise-logo-05-flow-lines.svg */; };
+		B3A51025F43BDAA5B8335DDD /* InventoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A7ACFC5CB4A2451E046F4B0 /* InventoryView.swift */; };
+		B593FE4174CD67C3CA4431A5 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45E9BCE272C2FF75F5F6DC9C /* SettingsViewModel.swift */; };
+		B6B38604498E37698A2D6781 /* ShelfLifeAdvisor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A66D7A988ABD5F6E59907152 /* ShelfLifeAdvisor.swift */; };
+		B88096C9D0F7235E726E7A97 /* HealthAdviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE117E78D55170E89C08DABB /* HealthAdviceDetailView.swift */; };
+		B91759BA927FB554B43A5304 /* FoodItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6BDFE11915E6CD4B133484 /* FoodItem.swift */; };
+		BBA42556BBE595949E992075 /* NotificationScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F4F76A637E58A4A31DE098 /* NotificationScheduler.swift */; };
+		BBF607F4DE33F4801743A7EF /* freshwise-logo-primary.svg in Resources */ = {isa = PBXBuildFile; fileRef = 69788D496F8EE3D804BFC65B /* freshwise-logo-primary.svg */; };
+		BDCD9DAA029B32EEEE7A3AFC /* InteractiveSurfaceStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70BCEDC70C5804A7B44A11AF /* InteractiveSurfaceStyle.swift */; };
+		CCB917568562DAED35EA0381 /* freshwise-logo-showcase.html in Resources */ = {isa = PBXBuildFile; fileRef = C3CC2AF4AC22E4437072660F /* freshwise-logo-showcase.html */; };
+		D0AC99D07A80F8EFBE4F2A4E /* AIRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C6349DCC90D25CB5DE443A /* AIRecognitionService.swift */; };
+		D2A8F2B7357775FA6711B581 /* FreshwiseMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = A61C0022A425622A4681E7D8 /* FreshwiseMotion.swift */; };
+		D804BBB4F069132A922BD79B /* AppLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA675A02E51FEAF389BCC44D /* AppLayout.swift */; };
+		D8F2FC0EACF923800FDB36C6 /* FreshwiseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2B686F16038F6256C404CF /* FreshwiseApp.swift */; };
+		DA11CB3BC1756364E5215C70 /* EmptyStateCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 170633CDE58313C035CD9A5C /* EmptyStateCard.swift */; };
+		DCD0972768BF68303A59F9B9 /* GeneratedSecrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = 543CD031ADDAF3306E4A03E0 /* GeneratedSecrets.plist */; };
+		E2768DDFB48E18C906B206F9 /* AIProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14E004A7A803582BBB3B7AA /* AIProvider.swift */; };
+		E2C4D454B964FDF3E0AFC2B7 /* AppShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48A889DB91CEEC114696143F /* AppShellView.swift */; };
+		E539AA087F1B61F383371C75 /* AdviceCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 126388F1804F141956B9BA7A /* AdviceCard.swift */; };
+		E6A30FDC9F12630B515B0F4F /* freshwise-logo-01-fresh-cycle.svg in Resources */ = {isa = PBXBuildFile; fileRef = FFE1BF6E31A5C7C1E795692E /* freshwise-logo-01-fresh-cycle.svg */; };
+		EB09CAF6F27E163955D8C7DB /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE07545316B8B885E957FBEA /* SectionHeader.swift */; };
+		ED037576320BDEAFE7AEF5F3 /* KimiVisionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB67DC22E0BC1A91BF7570F9 /* KimiVisionService.swift */; };
+		F34FFEEEFE5CC3B8E0B6CB73 /* FoodRecognitionPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC95FAAF5BADE299B66666BF /* FoodRecognitionPrompt.swift */; };
+		F4060396A7BD224F85146C85 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA4C9A9871084114FBE64DB /* RootTabView.swift */; };
+		F6484087F94FAA5C1C86B6D7 /* AddFoodViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 378ED828BF38B07C6C1391D5 /* AddFoodViewModel.swift */; };
+		FCD8722F62AFD327EF96C3CD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DB7041449D1F435CD34B009 /* SettingsView.swift */; };
+		FE767A22522ABA8359DAADDF /* KimiFoodRecognitionResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 578D91EFC944DC0FC02A45CD /* KimiFoodRecognitionResult.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F8A136F76799FE27E4369EBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8BAFAFF0687BD9F3FD2BB3D6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D65C63B64367104AFFBB12F4;
+			remoteInfo = Freshwise;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		126388F1804F141956B9BA7A /* AdviceCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdviceCard.swift; sourceTree = "<group>"; };
+		170633CDE58313C035CD9A5C /* EmptyStateCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateCard.swift; sourceTree = "<group>"; };
+		174313D91329B6BCB9338F76 /* freshwise-logo-05-flow-lines.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-05-flow-lines.svg"; sourceTree = "<group>"; };
+		17F4F76A637E58A4A31DE098 /* NotificationScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationScheduler.swift; sourceTree = "<group>"; };
+		23267B7CE92259A05F0A022A /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		2A1C42B95D6B7A2931695FE1 /* FoodEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodEnums.swift; sourceTree = "<group>"; };
+		360D3C9D37120AE665024F6C /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		378ED828BF38B07C6C1391D5 /* AddFoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodViewModel.swift; sourceTree = "<group>"; };
+		3D71135518FFF28A94B684E5 /* freshwise-logo-04-orbit-dots.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-04-orbit-dots.svg"; sourceTree = "<group>"; };
+		3DB7041449D1F435CD34B009 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		41203A7C82464F4F4972045E /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		42FD9B21BE5DA5D708E43DCD /* CustomAIModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomAIModelStore.swift; sourceTree = "<group>"; };
+		45E9BCE272C2FF75F5F6DC9C /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		4699D331FD47F7B4796BDAC1 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		4732C42430EC3D6C64B86377 /* freshwise-logo-02-cold-leaf.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-02-cold-leaf.svg"; sourceTree = "<group>"; };
+		47407756F07B5B9CE9DB06BA /* HealthAdviceCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAdviceCenterView.swift; sourceTree = "<group>"; };
+		4797F0981F7708F54FAF98F4 /* EditFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditFoodView.swift; sourceTree = "<group>"; };
+		48A889DB91CEEC114696143F /* AppShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShellView.swift; sourceTree = "<group>"; };
+		4D2F41E6534B2DD9B657C7B0 /* ShelfLifeAdvisorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShelfLifeAdvisorTests.swift; sourceTree = "<group>"; };
+		528C33862C5191A9F6865603 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		543CD031ADDAF3306E4A03E0 /* GeneratedSecrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = GeneratedSecrets.plist; sourceTree = "<group>"; };
+		578D91EFC944DC0FC02A45CD /* KimiFoodRecognitionResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiFoodRecognitionResult.swift; sourceTree = "<group>"; };
+		57CC2D39A00AA9E5DD29E29A /* .env */ = {isa = PBXFileReference; lastKnownFileType = text; path = .env; sourceTree = "<group>"; };
+		69788D496F8EE3D804BFC65B /* freshwise-logo-primary.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-primary.svg"; sourceTree = "<group>"; };
+		6BD93F88E719B57C5BED6745 /* freshwise-logo-2048.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "freshwise-logo-2048.png"; sourceTree = "<group>"; };
+		70BCEDC70C5804A7B44A11AF /* InteractiveSurfaceStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveSurfaceStyle.swift; sourceTree = "<group>"; };
+		72EEAF1C6D68AB5DCD3349DB /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		73D37E0703D659129F35C154 /* FoodDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailView.swift; sourceTree = "<group>"; };
+		774D931CF1F57501C7740615 /* AddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodView.swift; sourceTree = "<group>"; };
+		7907C3F637D587116C916321 /* MetricCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricCard.swift; sourceTree = "<group>"; };
+		7A7ACFC5CB4A2451E046F4B0 /* InventoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryView.swift; sourceTree = "<group>"; };
+		7BBF80ABF22D1626D0F20D82 /* CustomAIModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomAIModelTests.swift; sourceTree = "<group>"; };
+		7C2A252CD4AA7EE8D5E8BF14 /* LegacySampleDataCleaner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacySampleDataCleaner.swift; sourceTree = "<group>"; };
+		7C6BDFE11915E6CD4B133484 /* FoodItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodItem.swift; sourceTree = "<group>"; };
+		7ED3A32C3C476A12E0EBE975 /* AppLocalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLocalizer.swift; sourceTree = "<group>"; };
+		80E181E5C189B8A38B55DCB0 /* Freshwise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Freshwise.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		85C6349DCC90D25CB5DE443A /* AIRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIRecognitionService.swift; sourceTree = "<group>"; };
+		871B796D3685E768CCF2E061 /* HealthScoreRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthScoreRing.swift; sourceTree = "<group>"; };
+		8C92D04E6F2EC0F16CF27605 /* ImageSourceMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageSourceMenu.swift; sourceTree = "<group>"; };
+		9184018BD9C9B295EEEDDF43 /* LaunchAnimationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAnimationView.swift; sourceTree = "<group>"; };
+		94BCEA30288484E0141D2482 /* freshwise-logo-03-punched-freshness.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-03-punched-freshness.svg"; sourceTree = "<group>"; };
+		9908D6B1F3A1132441F26BD9 /* InventoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InventoryViewModel.swift; sourceTree = "<group>"; };
+		99808FBE58F6D42A986438D3 /* FoodCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodCard.swift; sourceTree = "<group>"; };
+		9CBE7B05F2DA824D7F7C37BF /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		9FA88F0368C1B5D2E03F53EB /* FoodStatusCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodStatusCalculator.swift; sourceTree = "<group>"; };
+		A61C0022A425622A4681E7D8 /* FreshwiseMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreshwiseMotion.swift; sourceTree = "<group>"; };
+		A66D7A988ABD5F6E59907152 /* ShelfLifeAdvisor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShelfLifeAdvisor.swift; sourceTree = "<group>"; };
+		A8CA59F67344CB116879B9AD /* ApplicationSupportDirectory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationSupportDirectory.swift; sourceTree = "<group>"; };
+		A9E2A227995A590BE7CA56A1 /* FoodDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailViewModel.swift; sourceTree = "<group>"; };
+		AB6A4AF501E48D22231AD162 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AC95FAAF5BADE299B66666BF /* FoodRecognitionPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodRecognitionPrompt.swift; sourceTree = "<group>"; };
+		AE06AE054B1D2B0DC8C229D5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AFDF07A93D5C4D9B0E5ED57F /* FreshwiseMotionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreshwiseMotionTests.swift; sourceTree = "<group>"; };
+		B1135D34E4F5A0046F1A1A97 /* ImageDataProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageDataProcessor.swift; sourceTree = "<group>"; };
+		B14E004A7A803582BBB3B7AA /* AIProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProvider.swift; sourceTree = "<group>"; };
+		B1C031C340A2252327AAA893 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		B5E71B76A31CDC278CF5F143 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		BE07545316B8B885E957FBEA /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
+		BE8BB88B9E501F26B4DC28B7 /* HealthAdvice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAdvice.swift; sourceTree = "<group>"; };
+		BF6A1AEE7846B5580959D298 /* KimiConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiConfiguration.swift; sourceTree = "<group>"; };
+		C0EE4FF58D927501C1CB64A5 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		C21AC97DAEC60ABF7A6B4A8C /* FoodStatusCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodStatusCalculatorTests.swift; sourceTree = "<group>"; };
+		C3CC2AF4AC22E4437072660F /* freshwise-logo-showcase.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "freshwise-logo-showcase.html"; sourceTree = "<group>"; };
+		C54C9DFF859338EAB50C203B /* CustomModelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomModelViewModel.swift; sourceTree = "<group>"; };
+		C5BD7D4448250B9BB59B47FF /* AddFoodViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodViewModelTests.swift; sourceTree = "<group>"; };
+		CA66797E6B299929542580D1 /* FoodImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodImageView.swift; sourceTree = "<group>"; };
+		CB67DC22E0BC1A91BF7570F9 /* KimiVisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiVisionService.swift; sourceTree = "<group>"; };
+		DABE324D6B8F41908A3A6300 /* FreshwiseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FreshwiseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD2B686F16038F6256C404CF /* FreshwiseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreshwiseApp.swift; sourceTree = "<group>"; };
+		DE117E78D55170E89C08DABB /* HealthAdviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAdviceDetailView.swift; sourceTree = "<group>"; };
+		DEBB2422459B7F548F574908 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		DFE0BD369D1433CEDA2FF4FE /* freshwise-logo-06-connected-kitchen.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-06-connected-kitchen.svg"; sourceTree = "<group>"; };
+		E1FCFFF2FC40438BB368931C /* AIProviderVisionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIProviderVisionService.swift; sourceTree = "<group>"; };
+		E24D2D7B624FC1CB22D97F04 /* HealthAdviceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAdviceViewModel.swift; sourceTree = "<group>"; };
+		E628EED3938F4F2A0494EABA /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBadge.swift; sourceTree = "<group>"; };
+		EA675A02E51FEAF389BCC44D /* AppLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLayout.swift; sourceTree = "<group>"; };
+		EFD8A16AF52822522A821E0F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		F38BD84F7D4662B9BA86C8AD /* KimiVisionServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KimiVisionServiceTests.swift; sourceTree = "<group>"; };
+		F4BC6DFAA91C0AFC212586F1 /* CustomModelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomModelView.swift; sourceTree = "<group>"; };
+		F54A5E5BC4D7F7F9F0BFEFC0 /* FreshnessProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreshnessProgressBar.swift; sourceTree = "<group>"; };
+		FCEF5BE012F878601BE24358 /* AppPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferences.swift; sourceTree = "<group>"; };
+		FFA4C9A9871084114FBE64DB /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		FFE1BF6E31A5C7C1E795692E /* freshwise-logo-01-fresh-cycle.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = "freshwise-logo-01-fresh-cycle.svg"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		105165AC60EF201CF6916086 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				774D931CF1F57501C7740615 /* AddFoodView.swift */,
+				48A889DB91CEEC114696143F /* AppShellView.swift */,
+				F4BC6DFAA91C0AFC212586F1 /* CustomModelView.swift */,
+				4797F0981F7708F54FAF98F4 /* EditFoodView.swift */,
+				73D37E0703D659129F35C154 /* FoodDetailView.swift */,
+				47407756F07B5B9CE9DB06BA /* HealthAdviceCenterView.swift */,
+				DE117E78D55170E89C08DABB /* HealthAdviceDetailView.swift */,
+				EFD8A16AF52822522A821E0F /* HomeView.swift */,
+				7A7ACFC5CB4A2451E046F4B0 /* InventoryView.swift */,
+				9184018BD9C9B295EEEDDF43 /* LaunchAnimationView.swift */,
+				FFA4C9A9871084114FBE64DB /* RootTabView.swift */,
+				3DB7041449D1F435CD34B009 /* SettingsView.swift */,
+				9CBE7B05F2DA824D7F7C37BF /* StatisticsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2FD12710843A84669A8E773C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AE06AE054B1D2B0DC8C229D5 /* Assets.xcassets */,
+				543CD031ADDAF3306E4A03E0 /* GeneratedSecrets.plist */,
+				AB6A4AF501E48D22231AD162 /* Info.plist */,
+				C53EE3D934A0C683F6C9A788 /* Localizable.strings */,
+				F591E07EA3868F3CF21B213E /* Branding */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		422CE4BA96E80D61C7DDE0F5 /* FreshwiseTests */ = {
+			isa = PBXGroup;
+			children = (
+				C5BD7D4448250B9BB59B47FF /* AddFoodViewModelTests.swift */,
+				7BBF80ABF22D1626D0F20D82 /* CustomAIModelTests.swift */,
+				C21AC97DAEC60ABF7A6B4A8C /* FoodStatusCalculatorTests.swift */,
+				AFDF07A93D5C4D9B0E5ED57F /* FreshwiseMotionTests.swift */,
+				F38BD84F7D4662B9BA86C8AD /* KimiVisionServiceTests.swift */,
+				4D2F41E6534B2DD9B657C7B0 /* ShelfLifeAdvisorTests.swift */,
+			);
+			path = FreshwiseTests;
+			sourceTree = "<group>";
+		};
+		53E28EB2AB5046FA20AA4E66 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80E181E5C189B8A38B55DCB0 /* Freshwise.app */,
+				DABE324D6B8F41908A3A6300 /* FreshwiseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		83C240D3B34F9DF852171A90 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				57CC2D39A00AA9E5DD29E29A /* .env */,
+				B14E004A7A803582BBB3B7AA /* AIProvider.swift */,
+				2A1C42B95D6B7A2931695FE1 /* FoodEnums.swift */,
+				7C6BDFE11915E6CD4B133484 /* FoodItem.swift */,
+				BE8BB88B9E501F26B4DC28B7 /* HealthAdvice.swift */,
+				578D91EFC944DC0FC02A45CD /* KimiFoodRecognitionResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8E8213990B85138A51021F1C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E1FCFFF2FC40438BB368931C /* AIProviderVisionService.swift */,
+				85C6349DCC90D25CB5DE443A /* AIRecognitionService.swift */,
+				42FD9B21BE5DA5D708E43DCD /* CustomAIModelStore.swift */,
+				BF6A1AEE7846B5580959D298 /* KimiConfiguration.swift */,
+				CB67DC22E0BC1A91BF7570F9 /* KimiVisionService.swift */,
+				17F4F76A637E58A4A31DE098 /* NotificationScheduler.swift */,
+				A66D7A988ABD5F6E59907152 /* ShelfLifeAdvisor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		95EA5C4B7F5168CDF8643B88 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				EA675A02E51FEAF389BCC44D /* AppLayout.swift */,
+				A8CA59F67344CB116879B9AD /* ApplicationSupportDirectory.swift */,
+				7ED3A32C3C476A12E0EBE975 /* AppLocalizer.swift */,
+				FCEF5BE012F878601BE24358 /* AppPreferences.swift */,
+				4699D331FD47F7B4796BDAC1 /* AppTheme.swift */,
+				360D3C9D37120AE665024F6C /* AppTypography.swift */,
+				AC95FAAF5BADE299B66666BF /* FoodRecognitionPrompt.swift */,
+				9FA88F0368C1B5D2E03F53EB /* FoodStatusCalculator.swift */,
+				A61C0022A425622A4681E7D8 /* FreshwiseMotion.swift */,
+				B1135D34E4F5A0046F1A1A97 /* ImageDataProcessor.swift */,
+				7C2A252CD4AA7EE8D5E8BF14 /* LegacySampleDataCleaner.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		AC8BBFE4CA7D4C79E11DAA88 = {
+			isa = PBXGroup;
+			children = (
+				F1B996469177F3D8468BE851 /* Freshwise */,
+				422CE4BA96E80D61C7DDE0F5 /* FreshwiseTests */,
+				53E28EB2AB5046FA20AA4E66 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C845AB296353F016CAC49727 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				126388F1804F141956B9BA7A /* AdviceCard.swift */,
+				170633CDE58313C035CD9A5C /* EmptyStateCard.swift */,
+				99808FBE58F6D42A986438D3 /* FoodCard.swift */,
+				CA66797E6B299929542580D1 /* FoodImageView.swift */,
+				F54A5E5BC4D7F7F9F0BFEFC0 /* FreshnessProgressBar.swift */,
+				871B796D3685E768CCF2E061 /* HealthScoreRing.swift */,
+				23267B7CE92259A05F0A022A /* ImagePicker.swift */,
+				8C92D04E6F2EC0F16CF27605 /* ImageSourceMenu.swift */,
+				70BCEDC70C5804A7B44A11AF /* InteractiveSurfaceStyle.swift */,
+				7907C3F637D587116C916321 /* MetricCard.swift */,
+				BE07545316B8B885E957FBEA /* SectionHeader.swift */,
+				E628EED3938F4F2A0494EABA /* StatusBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		E3BC8C16C37C6EAD0DC0E2F1 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				378ED828BF38B07C6C1391D5 /* AddFoodViewModel.swift */,
+				C54C9DFF859338EAB50C203B /* CustomModelViewModel.swift */,
+				A9E2A227995A590BE7CA56A1 /* FoodDetailViewModel.swift */,
+				E24D2D7B624FC1CB22D97F04 /* HealthAdviceViewModel.swift */,
+				C0EE4FF58D927501C1CB64A5 /* HomeViewModel.swift */,
+				9908D6B1F3A1132441F26BD9 /* InventoryViewModel.swift */,
+				45E9BCE272C2FF75F5F6DC9C /* SettingsViewModel.swift */,
+				72EEAF1C6D68AB5DCD3349DB /* StatisticsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F1B996469177F3D8468BE851 /* Freshwise */ = {
+			isa = PBXGroup;
+			children = (
+				DD2B686F16038F6256C404CF /* FreshwiseApp.swift */,
+				C845AB296353F016CAC49727 /* Components */,
+				83C240D3B34F9DF852171A90 /* Models */,
+				2FD12710843A84669A8E773C /* Resources */,
+				8E8213990B85138A51021F1C /* Services */,
+				95EA5C4B7F5168CDF8643B88 /* Utilities */,
+				E3BC8C16C37C6EAD0DC0E2F1 /* ViewModels */,
+				105165AC60EF201CF6916086 /* Views */,
+			);
+			path = Freshwise;
+			sourceTree = "<group>";
+		};
+		F591E07EA3868F3CF21B213E /* Branding */ = {
+			isa = PBXGroup;
+			children = (
+				FFE1BF6E31A5C7C1E795692E /* freshwise-logo-01-fresh-cycle.svg */,
+				4732C42430EC3D6C64B86377 /* freshwise-logo-02-cold-leaf.svg */,
+				94BCEA30288484E0141D2482 /* freshwise-logo-03-punched-freshness.svg */,
+				3D71135518FFF28A94B684E5 /* freshwise-logo-04-orbit-dots.svg */,
+				174313D91329B6BCB9338F76 /* freshwise-logo-05-flow-lines.svg */,
+				DFE0BD369D1433CEDA2FF4FE /* freshwise-logo-06-connected-kitchen.svg */,
+				6BD93F88E719B57C5BED6745 /* freshwise-logo-2048.png */,
+				69788D496F8EE3D804BFC65B /* freshwise-logo-primary.svg */,
+				C3CC2AF4AC22E4437072660F /* freshwise-logo-showcase.html */,
+				B1C031C340A2252327AAA893 /* README.md */,
+			);
+			path = Branding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2C5655ACB419FE8B8680642E /* FreshwiseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5496401CD97E7C0525325B0B /* Build configuration list for PBXNativeTarget "FreshwiseTests" */;
+			buildPhases = (
+				07FFBDC00FE07DB6152B5DEE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B8C5FC88F8F216B75865EBDC /* PBXTargetDependency */,
+			);
+			name = FreshwiseTests;
+			packageProductDependencies = (
+			);
+			productName = FreshwiseTests;
+			productReference = DABE324D6B8F41908A3A6300 /* FreshwiseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D65C63B64367104AFFBB12F4 /* Freshwise */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A48869B197CED820EF5121D1 /* Build configuration list for PBXNativeTarget "Freshwise" */;
+			buildPhases = (
+				07A0EC12F2F17975817213E1 /* Sources */,
+				FA9CFB490EE52821D529D91B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Freshwise;
+			packageProductDependencies = (
+			);
+			productName = Freshwise;
+			productReference = 80E181E5C189B8A38B55DCB0 /* Freshwise.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8BAFAFF0687BD9F3FD2BB3D6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D65C63B64367104AFFBB12F4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 764658F2FD9818ED46953DF9 /* Build configuration list for PBXProject "Freshwise" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ja,
+				ko,
+				"zh-Hans",
+			);
+			mainGroup = AC8BBFE4CA7D4C79E11DAA88;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D65C63B64367104AFFBB12F4 /* Freshwise */,
+				2C5655ACB419FE8B8680642E /* FreshwiseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA9CFB490EE52821D529D91B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EC1313E737DC47A3471FDC9 /* Assets.xcassets in Resources */,
+				DCD0972768BF68303A59F9B9 /* GeneratedSecrets.plist in Resources */,
+				896E9520FDB6ADECC402B8A2 /* Localizable.strings in Resources */,
+				81FCE7BD5E5651219EF7C2E6 /* README.md in Resources */,
+				E6A30FDC9F12630B515B0F4F /* freshwise-logo-01-fresh-cycle.svg in Resources */,
+				0C9AD34F1223200B48455D90 /* freshwise-logo-02-cold-leaf.svg in Resources */,
+				854FC7295A94B21EA57EBF72 /* freshwise-logo-03-punched-freshness.svg in Resources */,
+				0DD6DE1E3D839BA65FB0E738 /* freshwise-logo-04-orbit-dots.svg in Resources */,
+				AF69C611D134BEB83C9217C2 /* freshwise-logo-05-flow-lines.svg in Resources */,
+				896B4456963CC7F5B3C7A51C /* freshwise-logo-06-connected-kitchen.svg in Resources */,
+				81ADBC66FD977CA674EBC5D6 /* freshwise-logo-2048.png in Resources */,
+				BBF607F4DE33F4801743A7EF /* freshwise-logo-primary.svg in Resources */,
+				CCB917568562DAED35EA0381 /* freshwise-logo-showcase.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		07A0EC12F2F17975817213E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2768DDFB48E18C906B206F9 /* AIProvider.swift in Sources */,
+				35D22D9AC1B3C580F8D392DA /* AIProviderVisionService.swift in Sources */,
+				D0AC99D07A80F8EFBE4F2A4E /* AIRecognitionService.swift in Sources */,
+				8506F3F5DC8B6A8CF798AE3E /* AddFoodView.swift in Sources */,
+				F6484087F94FAA5C1C86B6D7 /* AddFoodViewModel.swift in Sources */,
+				E539AA087F1B61F383371C75 /* AdviceCard.swift in Sources */,
+				D804BBB4F069132A922BD79B /* AppLayout.swift in Sources */,
+				5CED79D7DC6F2381DA978760 /* AppLocalizer.swift in Sources */,
+				1F8C4AC129F530311AE3147F /* AppPreferences.swift in Sources */,
+				E2C4D454B964FDF3E0AFC2B7 /* AppShellView.swift in Sources */,
+				7846E3120754F1DD974C2C8C /* AppTheme.swift in Sources */,
+				2A819DFD1427E240D6268B60 /* AppTypography.swift in Sources */,
+				8CBB5D5BB530A6DDADABF882 /* ApplicationSupportDirectory.swift in Sources */,
+				4B8DFD24DB76EDA051CDE5A0 /* CustomAIModelStore.swift in Sources */,
+				8B17F9D6F11F62932564C0B3 /* CustomModelView.swift in Sources */,
+				4CE0CE727969389C2ED2DF8D /* CustomModelViewModel.swift in Sources */,
+				151BD83183C95E127FF3682D /* EditFoodView.swift in Sources */,
+				DA11CB3BC1756364E5215C70 /* EmptyStateCard.swift in Sources */,
+				3AB80841A282E55EAF4D123E /* FoodCard.swift in Sources */,
+				725AA701291EFD736EE2F113 /* FoodDetailView.swift in Sources */,
+				752A0D80B68E0E506DB14AC6 /* FoodDetailViewModel.swift in Sources */,
+				37DF0C4FE2C9778100E16A6E /* FoodEnums.swift in Sources */,
+				025B1D93E7C822A3D10AF576 /* FoodImageView.swift in Sources */,
+				B91759BA927FB554B43A5304 /* FoodItem.swift in Sources */,
+				F34FFEEEFE5CC3B8E0B6CB73 /* FoodRecognitionPrompt.swift in Sources */,
+				703528C708559EAE1FBA8B86 /* FoodStatusCalculator.swift in Sources */,
+				57AC8778C22E16FB8E64F7ED /* FreshnessProgressBar.swift in Sources */,
+				D8F2FC0EACF923800FDB36C6 /* FreshwiseApp.swift in Sources */,
+				D2A8F2B7357775FA6711B581 /* FreshwiseMotion.swift in Sources */,
+				2A00CF712CAB9DE5164E2891 /* HealthAdvice.swift in Sources */,
+				26C2E4FA5A81CF7972EDA1B5 /* HealthAdviceCenterView.swift in Sources */,
+				B88096C9D0F7235E726E7A97 /* HealthAdviceDetailView.swift in Sources */,
+				9CB3E83643FFE9842EE4C675 /* HealthAdviceViewModel.swift in Sources */,
+				03002969471BCFCE2248D653 /* HealthScoreRing.swift in Sources */,
+				4856F2033B212502BB1487D9 /* HomeView.swift in Sources */,
+				338987174507F2D70CBBD7DF /* HomeViewModel.swift in Sources */,
+				AF4E7B0B6FF599C616E40444 /* ImageDataProcessor.swift in Sources */,
+				0B0B8D518B48E8A231277921 /* ImagePicker.swift in Sources */,
+				06F5817E24D921F0A4A7C438 /* ImageSourceMenu.swift in Sources */,
+				BDCD9DAA029B32EEEE7A3AFC /* InteractiveSurfaceStyle.swift in Sources */,
+				B3A51025F43BDAA5B8335DDD /* InventoryView.swift in Sources */,
+				42ECAB46BBE0396BF7712191 /* InventoryViewModel.swift in Sources */,
+				47794EC33354F0F5A700DDD9 /* KimiConfiguration.swift in Sources */,
+				FE767A22522ABA8359DAADDF /* KimiFoodRecognitionResult.swift in Sources */,
+				ED037576320BDEAFE7AEF5F3 /* KimiVisionService.swift in Sources */,
+				34486D8C09A4F3FD6C6C7D75 /* LaunchAnimationView.swift in Sources */,
+				2B2C657A76E863248A477391 /* LegacySampleDataCleaner.swift in Sources */,
+				7FF3FD00166A34D1EF4AA629 /* MetricCard.swift in Sources */,
+				BBA42556BBE595949E992075 /* NotificationScheduler.swift in Sources */,
+				F4060396A7BD224F85146C85 /* RootTabView.swift in Sources */,
+				EB09CAF6F27E163955D8C7DB /* SectionHeader.swift in Sources */,
+				FCD8722F62AFD327EF96C3CD /* SettingsView.swift in Sources */,
+				B593FE4174CD67C3CA4431A5 /* SettingsViewModel.swift in Sources */,
+				B6B38604498E37698A2D6781 /* ShelfLifeAdvisor.swift in Sources */,
+				3FE4429AE34ABEDD90E4D27F /* StatisticsView.swift in Sources */,
+				26A615819BB562C71B1330EC /* StatisticsViewModel.swift in Sources */,
+				850E5D26E2D2F45EDBA322D1 /* StatusBadge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07FFBDC00FE07DB6152B5DEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FF29CFB9FDBBBFCA3B3B8F5 /* AddFoodViewModelTests.swift in Sources */,
+				AB18833E2C9A2CBE25C34EC3 /* CustomAIModelTests.swift in Sources */,
+				28C9C0451CEAB137FDEFBDAE /* FoodStatusCalculatorTests.swift in Sources */,
+				99810B29C26C77DF0F2423A5 /* FreshwiseMotionTests.swift in Sources */,
+				3DD346F1E54AB204C999CFAC /* KimiVisionServiceTests.swift in Sources */,
+				3DDF068439DD696A440FD3E3 /* ShelfLifeAdvisorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B8C5FC88F8F216B75865EBDC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D65C63B64367104AFFBB12F4 /* Freshwise */;
+			targetProxy = F8A136F76799FE27E4369EBB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		C53EE3D934A0C683F6C9A788 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				528C33862C5191A9F6865603 /* en */,
+				B5E71B76A31CDC278CF5F143 /* ja */,
+				41203A7C82464F4F4972045E /* ko */,
+				DEBB2422459B7F548F574908 /* zh-Hans */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0658034FE5B4C10B678E0958 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		16B12280B62E3770DBC2193E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7FA5B0F71B2ADBD53A9BD330 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qingteng.freshwise.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Freshwise.app/Freshwise";
+			};
+			name = Debug;
+		};
+		9434A03232C8FAE97254D97E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2UYA2Z7QQP;
+				INFOPLIST_FILE = Freshwise/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qingteng.freshwise;
+				PRODUCT_NAME = Freshwise;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		974FFB62F641880E39560AE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qingteng.freshwise.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Freshwise.app/Freshwise";
+			};
+			name = Release;
+		};
+		E933FCB3634854EC0B3CA183 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 2UYA2Z7QQP;
+				INFOPLIST_FILE = Freshwise/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.qingteng.freshwise;
+				PRODUCT_NAME = Freshwise;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5496401CD97E7C0525325B0B /* Build configuration list for PBXNativeTarget "FreshwiseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FA5B0F71B2ADBD53A9BD330 /* Debug */,
+				974FFB62F641880E39560AE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		764658F2FD9818ED46953DF9 /* Build configuration list for PBXProject "Freshwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16B12280B62E3770DBC2193E /* Debug */,
+				0658034FE5B4C10B678E0958 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A48869B197CED820EF5121D1 /* Build configuration list for PBXNativeTarget "Freshwise" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E933FCB3634854EC0B3CA183 /* Debug */,
+				9434A03232C8FAE97254D97E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8BAFAFF0687BD9F3FD2BB3D6 /* Project object */;
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知流线标志</title>
+  <desc id="desc">三条由短到长的流线和一片叶子，代表从识别到提醒的连续保鲜流程。</desc>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4">
+    <path d="M25 61c9-18 24-25 43-22"/>
+    <path d="M29 72c13-18 30-24 48-17"/>
+    <path d="M39 82c10-9 21-12 32-9"/>
+  </g>
+  <path fill="currentColor" d="M62 31c8-6 15-5 19-2-1 8-7 13-15 13-4 0-7-1-10-4 2-3 4-5 6-7Z"/>
+</svg>

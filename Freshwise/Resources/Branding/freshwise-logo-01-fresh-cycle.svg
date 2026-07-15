@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">鲜知新鲜循环标志</title>
+  <desc id="desc">一个开放的循环箭头与一片叶子，代表食品保鲜和及时处理。</desc>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M29 58a23 23 0 1 1 23 22"/>
+    <path d="m52 80 1-9 8 4"/>
+  </g>
+  <path fill="currentColor" d="M58 34c8-7 16-6 21-2-2 9-9 14-18 14-5 0-9-2-13-6 3-3 6-5 10-6Z"/>
+</svg>
